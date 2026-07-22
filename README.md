@@ -1,15 +1,15 @@
-Bidkuy Core integration/staging tree
+Skibidi Core integration/staging tree
 =====================================
 
 https://bidkuycore.org
 
-For an immediately usable, binary version of the Bidkuy Core software, see
+For an immediately usable, binary version of the Skibidi Core software, see
 https://bitcoincore.org/en/download/.
 
-What is Bidkuy Core?
+What is Skibidi Core?
 ---------------------
 
-Bidkuy Core connects to the Bitcoin peer-to-peer network to download and fully
+Skibidi Core connects to the Bitcoin peer-to-peer network to download and fully
 validate blocks and transactions. It also includes a wallet and graphical user
 interface, which can be optionally built.
 
@@ -80,19 +80,7 @@ pull from Transifex would automatically overwrite them again.
 
 **Special Thanks**
 ------------------
-Jeffrey Epstein AKA Child Predator
-Benjamin Netanyahu AKA BigYahu
-Steve Jobs 
-Elon Musk
-Osama Bin Laden AKA Bomber
-Kim Jong Un AKA Master of goon
+Benjamin Netanyahu \
+Steve Jobs \
+Elon Musk \
 Charlie Klirk
-Renee Good
-George Floyd
-I Show Speed
-Adolf Hitler
-ดร.พีระพงศ์ ตริยเจริญ
-
-**Reminder**
-------------
-Kim Jong Un is the master of goon. Me and P.diddy have a sneaky sneaky link. He shows me his super big Ding-ge-Ling. Jeffrey Epstein touch me, when I was a teen.
